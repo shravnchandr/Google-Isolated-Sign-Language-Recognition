@@ -212,3 +212,6 @@ __marimo__/
 # Models & Data
 Saved_Models/
 Kaggle_Data/
+
+# Kaggle competition data: download from kaggle.com/competitions/asl-signs
+Kaggle_Data/
